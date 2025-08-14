@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Make calendar tiles visibly colored on dark background */
+.react-calendar__tile.att-present {
+  background: #16a34a !important; /* green-600 */
+  color: white !important;
+  border-radius: 6px !important;
+}
+
+.react-calendar__tile.att-absent {
+  background: #ef4444 !important; /* red-500 */
+  color: white !important;
+  border-radius: 6px !important;
+}
